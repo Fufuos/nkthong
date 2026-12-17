@@ -4,6 +4,17 @@ import RoleComponent from "./RoleComponent.astro";
 
 const experiences = [
   {
+    startDate: "Nov. 2026",
+    endDate: "Present",
+    role: "Automation Specialist",
+    company: "Resolute Solutions",
+    href: "https://resolutesolns.com/",
+    description:
+      "Develop and deploying automated workflows and integrations for enterprise and public-sector clients \
+      using UiPath, Python, and C# to streamline business processes and reduce manual overhead and improve process reliability.",
+    technologies: ["UiPath", "Python", "C#", "VB.NET"],
+  },
+  {
     startDate: "Nov. 2025",
     endDate: "Oct. 2026",
     role: "DevOps Engineer Intern",
@@ -47,19 +58,17 @@ const experiences = [
 ---
 
 <SectionWrapper id="experience" aria-label="Work experience">
-  <div
-    class="sticky top-0 z-20 -mx-6 mb-4 w-screen px-6 py-5 md:-mx-12 md:px-12 lg:sr-only lg:relative lg:top-auto lg:mx-auto lg:w-full lg:px-0 lg:py-0 lg:opacity-0"
-  >
-    <h2
-      class="text-sm font-bold uppercase tracking-widest text-slate-200 lg:sr-only"
-    >
+  <div class="sticky top-0 z-20 -mx-6 mb-4 w-screen px-6 py-5 md:-mx-12 md:px-12 lg:sr-only lg:relative lg:top-auto lg:mx-auto lg:w-full lg:px-0 lg:py-0 lg:opacity-0">
+    <h2 class="text-sm font-bold uppercase tracking-widest text-slate-200 lg:sr-only">
       Experience
     </h2>
   </div>
 
   <div>
     <ol class="group/list">
-      {experiences.map((experience) => <RoleComponent {...experience} />)}
+      {experiences.map((experience) => (
+        <RoleComponent {...experience} />
+      ))}
     </ol>
   </div>
 </SectionWrapper>
